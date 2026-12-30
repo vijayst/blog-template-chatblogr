@@ -1,5 +1,18 @@
 [
   {
+    "slug": "welcome-to-chatblogr-try-editing-this-post",
+    "title": "Welcome to ChatBlogr. Try editing this post.",
+    "description": "Give this page a new opening line, or turn a conversation with your favorite AI assistant into your first blog post.",
+    "author": "Anonymous",
+    "writerId": "f6a559ba-1f05-493e-a111-703f513eb9d5",
+    "coverImage": "/posts/images/033c113991e8c024c15aad702d8d08e719c5e09564b2c839fb6aff97a6d397ea.jpeg",
+    "createdTime": "2026-12-30T03:08:10.007Z",
+    "updatedTime": "2026-12-30T03:08:10.007Z",
+    "chatId": "ff2de376-39f2-472c-854a-90e08c1a4332",
+    "redirects": [],
+    "sha": "0914da00637a7abe1e5c262085f5ac9c06e334c2"
+  },
+  {
     "slug": "welcome-to-our-blog-fresh-ideas-deep-dives-community-vibes",
     "title": "Welcome to Our Blog: Fresh Ideas, Deep Dives & Community Vibes",
     "description": "Explore tech trends, creative hobbies, and life hacks in bite‑size deep dives. Join the conversation, comment, subscribe, and share the love!",
