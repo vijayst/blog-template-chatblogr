@@ -3,9 +3,9 @@ slug: welcome-to-our-blog-fresh-ideas-deep-dives-community-vibes
 title: "Welcome to Our Blog: Fresh Ideas, Deep Dives & Community Vibes"
 description: Explore tech trends, creative hobbies, and life hacks in bite‑size deep dives. Join the conversation, comment, subscribe, and share the love!
 author: Vijay Thirugnanam
-coverImage: ""
+coverImage: /posts/images/a019b9964919c0863ef3d30d1f73dfbfa0a8ce42ae56aa52a27905d11e85ab38.jpeg
 createdTime: 2026-12-30T02:30:13.810Z
-updatedTime: 2026-12-30T02:30:13.810Z
+updatedTime: 2026-12-30T03:19:59.853Z
 chatId: b4ff58c6-7c32-40c8-876e-c5b0fd1a0b17
 redirects: []
 ---
